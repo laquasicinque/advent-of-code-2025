@@ -4,7 +4,7 @@
     "jsr:@std/internal@^1.0.12": "1.0.12",
     "jsr:@std/path@*": "1.1.3",
     "npm:@types/node@*": "24.2.0",
-    "npm:it-al@^1.3.8": "1.3.8"
+    "npm:it-al@^1.3.9": "1.3.9"
   },
   "jsr": {
     "@std/internal@1.0.12": {
@@ -24,8 +24,8 @@
         "undici-types"
       ]
     },
-    "it-al@1.3.8": {
-      "integrity": "sha512-AmhUWtDnW/hzsbbJ4Ieom7VWU7IQ1A5qgsvdfsMCla42jftPbq47dUdqayOFxh/aS8rGA/cgPhA5oWyrqEQQkw=="
+    "it-al@1.3.9": {
+      "integrity": "sha512-rjB6XbSpMlppods/dhf//O8Mh4DbFAtX+L1Vx7A9ggI8x4IRBZH74bUvl083iFcKg+bhySOD8yxrPstfCdSYxw=="
     },
     "undici-types@7.10.0": {
       "integrity": "sha512-t5Fy/nfn+14LuOc2KNYg75vZqClpAiqscVvMygNnlsHBFpSXdJaYtXMcdNLpl/Qvc3P2cB3s6lOV51nqsFq4ag=="
@@ -69,7 +69,7 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:it-al@^1.3.8"
+      "npm:it-al@^1.3.9"
     ]
   }
 }

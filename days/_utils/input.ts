@@ -6,7 +6,9 @@ import * as path from "jsr:@std/path";
 export function getInput(fileName = "data") {
   const entry = getEntryFile();
   const dirname = path.dirname(entry);
-  return Deno.readTextFileSync(path.resolve(dirname, "./data.txt")).trim();
+  return Deno.readTextFileSync(
+    path.resolve(dirname, `./${fileName}.txt`)
+  ).trim();
 }
 
 export function getInputLines(fileName = "data") {
