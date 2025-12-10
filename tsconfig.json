@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["ESNext", "deno.ns", "DOM"],
+    "module": "ESNext",
+    "paths": {
+      "@utils/*": ["./days/_utils/*"]
+    }
+  }
+}
